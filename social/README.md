@@ -16,8 +16,8 @@ every platform applies.
 ## Headers
 
 `headers/<platform>/`, PNG, ready to upload as they are. X and LinkedIn split into
-`company/` for Polylane's own accounts and `personal/` for your own profile; GitHub and
-YouTube are company only. The layouts already keep the copy and
+`company/` for Polylane's own accounts and `personal/` for your own profile; GitHub,
+YouTube and Luma are company only. The layouts already keep the copy and
 logo clear of the profile photo and of mobile cropping, so don't reposition them.
 
 Each file name says which line it carries:
@@ -33,6 +33,7 @@ A name ending in `-logo` adds the Polylane logo. `logo-only` is the logo with no
 | LinkedIn | Company page cover (`company/`), profile background (`personal/`) | 2256×382 and 3168×792 (2× of 1128×191 and 1584×396) |
 | GitHub | Banner at the top of the org profile README | 2560×640 (2× of 1280×320) |
 | YouTube | Channel banner | 2560×1440 |
+| Luma | Calendar cover at [luma.com/polylane](https://luma.com/polylane): `luma-on-call.png` on a dark calendar, `-light` on a light one, `-wide` if Luma crops thinner | 2400×800 and 2400×600 |
 
 Every file is under its platform's upload limit.
 
@@ -40,3 +41,7 @@ Every file is under its platform's upload limit.
 
 Exported from the Figma file "Polylane · Social headers". Change the design there and
 re-export, rather than editing the PNGs.
+
+The Luma covers are the exception: they draw the `lanes` scene from polylanedotcom's
+`scripts/dot-art/dotart.py`, with the line set like the polylane.com homepage headline: Instrument Sans Regular, -0.025em tracking. To change them,
+re-render the scene rather than editing the PNGs.
