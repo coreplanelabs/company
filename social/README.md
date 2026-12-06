@@ -43,5 +43,5 @@ Exported from the Figma file "Polylane · Social headers". Change the design the
 re-export, rather than editing the PNGs.
 
 The Luma covers are the exception: they draw the `lanes` scene from polylanedotcom's
-`scripts/dot-art/dotart.py`, with the line set in Helvetica Neue Bold at -0.035em tracking to match the other headers. To change them,
+`scripts/dot-art/dotart.py`, with the line set like the polylane.com homepage headline: Instrument Sans Regular, -0.025em tracking. To change them,
 re-render the scene rather than editing the PNGs.
